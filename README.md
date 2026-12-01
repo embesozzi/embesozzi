@@ -27,4 +27,4 @@ Technical articles, research, projects, conference presentations, and publicatio
 
 [**Technical Articles, Research & Insights →**](https://embesozzi.github.io/)
 
-[18 Posts](https://embesozzi.github.io/#featured) · [7 Projects & Labs](https://embesozzi.github.io/#projects) · [5 Talks](https://embesozzi.github.io/#speaking) · [1 Book](https://embesozzi.github.io/#books)
+[18 Posts](https://embesozzi.github.io/#featured) · [9 Projects & Labs](https://embesozzi.github.io/#projects) · [5 Talks](https://embesozzi.github.io/#speaking) · [1 Book](https://embesozzi.github.io/#books)
